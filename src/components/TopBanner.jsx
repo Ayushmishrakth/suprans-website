@@ -49,6 +49,21 @@ export default function TopBanner() {
             white-space: nowrap;
             padding-right: 4rem; /* spacing between loops */
           }
+          @keyframes blinkPop {
+           0%, 100% {
+            opacity: 1;
+            transform: scale(1);
+           }
+           50% {
+            opacity: 0.4;
+            transform: scale(1.2);
+            }
+          }
+          .blink-pop{
+            animation: blinkPop 1.5s ease-in-out infinite;
+            color: #fff700;
+            front-weight: bold;
+            }
         `}
       </style>
 
@@ -60,7 +75,7 @@ export default function TopBanner() {
                 <span key={index} className="mr-16 inline-block">
                   {record.fields?.Text}{" "}
                   <span className="font-bold">{record.fields?.Date}</span>.{" "}
-                  <a href="#" className="underline hover:text-gray-200">
+                  <a href="#" className="underline hover:text-gray-200 blink-pop">
                     Register Now!
                   </a>{" "}
                   🚀 Don’t miss this opportunity!

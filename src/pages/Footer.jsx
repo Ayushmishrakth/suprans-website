@@ -1,4 +1,3 @@
-
 import { NavLink } from "react-router-dom";
 import {
   FaFacebookF,
@@ -34,9 +33,7 @@ const Footer = () => {
           </p>
           <div className="flex items-start gap-2 text-sm md:text-base flex-wrap">
             <FaEnvelope className="text-red-600 mt-1" />
-            <span>
-              ds@suprans.in, info@suprans.in, travel@suprans.in
-            </span>
+            <span>ds@suprans.in, info@suprans.in, travel@suprans.in</span>
           </div>
           <div className="flex items-start gap-2 text-sm md:text-base flex-wrap">
             <FaPhone className="text-red-600 mt-1" />
@@ -137,14 +134,14 @@ const Footer = () => {
         </p>
       </div>
 
-      {/* 🔼 Scroll to Top Button — Mobile Only */}
-      <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 z-50 md:hidden">
+      {/* 🔼 Scroll to Top Button (responsive) */}
+      <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 z-50 md:bottom-10 md:right-10 md:left-auto md:translate-x-0">
         <button
           onClick={scrollToTop}
-          className="p-3 rounded-full bg-red-600 text-white shadow-lg hover:bg-red-700 transition"
+          className="p-4 rounded-full bg-red-600 text-white shadow-lg hover:bg-red-700 transition"
           aria-label="Scroll to top"
         >
-          <FaArrowUp />
+          <FaArrowUp size={20} />
         </button>
       </div>
 

@@ -6,15 +6,16 @@ const airtableToken = import.meta.env.VITE_AIRTABLE_TOKEN;
 const AIRTABLE_URL = `https://api.airtable.com/v0/${import.meta.env.VITE_AIRTABLE_BASE_ID}/${import.meta.env.VITE_AIRTABLE_TABLE_NAME_Model_Form}`;
 
 const countryCodes = [
-  { code: "+92", name: "Pakistan" },
-  { code: "+94", name: "Sri Lanka" },
-  { code: "+880", name: "Bangladesh" },
-  { code: "+91", name: "India" },
-  { code: "+977", name: "Nepal" },
-  { code: "+61", name: "Australia" },
+    
   { code: "+1", name: "USA" },
-  { code: "+44", name: "England" },
-  { code: "+27", name: "South Africa" },
+  { code: "+61", name: "AUSTRALIA" },
+  { code: "+44", name: "UK" },
+  { code: "+27", name: "SOUTH AFRICA" },
+  { code: "+91", name: "INDIA" },
+  { code: "+92", name: "PAKISTAN" },
+  { code: "+977", name: "NEPAL" },
+  { code: "+94", name: "SRI LANKA" },
+  { code: "+880", name: "BANGLADESH" },
   { code: "other", name: "Other (Enter manually)" },
 ];
 
@@ -25,6 +26,8 @@ const servicesOptions = [
   "Canton Fair",
   "Video Call",
   "Watch",
+  "Other",
+  
 ];
 
 export default function RegisterModal({ isOpen, onClose }) {
@@ -121,8 +124,8 @@ export default function RegisterModal({ isOpen, onClose }) {
     <>
       {/* Overlay (transparent background) + Centered Modal */}
       <div
-        className="fixed inset-0 z-50 flex items-center justify-center p-4"
-        style={{ backgroundColor: "transparent" }} // Transparent overlay background
+        className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/30 backdrop-blur-sm"
+        onClick={(e) => e.stopPropagarion()}
       >
         <div
           className="
@@ -159,10 +162,10 @@ export default function RegisterModal({ isOpen, onClose }) {
           </button>
 
           {/* Title */}
-          <h2 className="flex items-center text-2xl sm:text-3xl font-extrabold mb-6">
-            <span>Register Now</span>
+          <h2 className="text-2xl sm:text-3xl font-extrabold mb-6 text-center">
+            Register Now
           </h2>
-
+          
           {/* Form */}
           <form onSubmit={handleSubmit} className="space-y-4 text-gray-700">
             <input
@@ -236,7 +239,7 @@ export default function RegisterModal({ isOpen, onClose }) {
               name="services"
               value={form.services}
               onChange={handleChange}
-              className="w-full border border-gray-300 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-red-600"
+              className="w-full border border-gray-300 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-red-600 focus:ring-2 focus:ring-red-600"
               required
             >
               <option value="" disabled>

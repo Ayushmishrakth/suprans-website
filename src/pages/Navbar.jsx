@@ -45,14 +45,14 @@ export default function Navbar() {
       {/* Fixed Top Banner + Navbar */}
       <div ref={containerRef} className="fixed top-0 left-0 w-full z-50">
         <TopBanner />
-        <nav className="flex items-center justify-between bg-white px-4 sm:px-6 py-3 shadow-md">
+        <nav className="flex items-center justify-between bg-white px-8 sm:px-12 py-5 shadow-md">
           {/* Logo */}
-          <div className="text-xl sm:text-2xl font-bold text-black">
+          <div className="text-xl sm:text-4xl font-extrabold text-black">
             Suprans<span className="text-red-600">.</span>
           </div>
 
           {/* Desktop Menu */}
-          <ul className="hidden md:flex space-x-6 text-gray-700 font-medium items-center">
+          <ul className="hidden md:flex space-x-10 text-gray-800 text-lg font-semibold items-center">
             <li>
               <NavLink to="/" className={navLinkClass}>
                 Home
@@ -60,7 +60,7 @@ export default function Navbar() {
             </li>
             <li className="relative group">
               <NavLink to="/services/dropshipping" className={navLinkClass}>
-                Services
+                Our Services
               </NavLink>
               <ul className="absolute left-0 top-full mt-2 hidden group-hover:flex flex-col bg-white shadow-md rounded-md z-50 w-48">
                 <li>
@@ -108,7 +108,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <button
               onClick={openModal}
-              className="bg-red-500 hover:bg-red-600 text-white px-5 py-2 rounded-full font-semibold shadow-md"
+              className="bg-red-500 hover:bg-red-600 text-white px-7 py-3 rounded-full text-lg font-bold shadow-lg"
             >
               Book a CALL
             </button>
@@ -145,7 +145,7 @@ export default function Navbar() {
 
           <details className="group">
             <summary className="cursor-pointer font-medium hover:text-red-600">
-              Services
+              Our Services
             </summary>
             <ul className="pl-4 mt-2 space-y-2">
               <li>

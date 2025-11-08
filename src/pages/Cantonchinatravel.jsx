@@ -1,8 +1,8 @@
-// import CantonNavbar from "../components/cantonChina/CantonNavbar";
+import CantonNavbar from "../components/cantonChina/CantonNavbar";
 import CantonFair from "../components/cantonChina/CantonFair";
 import AboutCantonFair from "../components/cantonChina/AboutCantonFair";
 import TravelPlans from "../components/cantonChina/TravelPlans";
-// import HeroSection from "../components/cantonChina/HeroSection";
+import HeroSection from "../components/cantonChina/HeroSection";
 import WhyJoinUs from "../components/cantonChina/WhyJoinUs";
 import CantonFairPlan from "../components/cantonChina/CantonFairPlan";
 import PlanCards from "../components/cantonChina/PlanCards";

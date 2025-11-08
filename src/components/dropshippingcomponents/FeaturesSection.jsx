@@ -19,7 +19,7 @@ const FeaturesSection = () => {
         data-aos="fade-right"
       >
         {/* Image */}
-        <div className="relative w-full md:w-1/2 max-w-md group cursor-pointer mx-auto md:ml-20">
+        <div className="relative w-full md:w-1/2 max-w-md group cursor-pointer mx-auto">
           <div className="absolute -top-3 -left-3 w-full h-full bg-red-600 rounded-xl z-0 transition-transform duration-500 group-hover:scale-105" />
           <div className="relative bg-black rounded-xl overflow-hidden border border-white z-10 transition-transform duration-500 group-hover:scale-105">
             <img
@@ -32,12 +32,12 @@ const FeaturesSection = () => {
 
         {/* Text */}
         <div
-          className="w-full md:w-1/2 text-center md:text-left px-4 md:px-0"
+          className="w-full md:w-1/2 text-left md:text-right md:pr-40 px-4 flex flex-col justify-center"
           data-aos="fade-left"
           data-aos-delay="200"
         >
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-3">Winning products</h2>
-          <p className="text-base sm:text-xl md:text-2xl max-w-md mx-auto md:mx-0">
+          <h2 className="text-2xl md:text-3xl font-bold mb-3">Winning products</h2>
+          <p className="text-base sm:text-xl md:text-2xl md:max-w-md md:ml-auto leading-relaxed">
             Our AI store builder loads your store with 10 proven winning products to start selling instantly.
           </p>
         </div>

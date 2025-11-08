@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 
 // Sample images — replace with your actual image imports
@@ -6,11 +5,13 @@ import wechat from "../../assets/images/wechat.png";
 import gpay from "../../assets/images/google.png";
 import whatsapp from "../../assets/images/Whatapp.png";
 import translator from "../../assets/images/translate.png";
+import VPN from "../../assets/images/VPN.png";
 
 import visa from "../../assets/images/PassportHelp.png";
 import flight from "../../assets/images/FlightBooking.png";
 import passport from "../../assets/images/PassportHelp.png";
 import hotel from "../../assets/images/FlightBooking.png";
+import eSIM from "../../assets/images/E-SIM.png";
 
 import alibaba from "../../assets/images/Alibaba.png";
 import indiamart from "../../assets/images/IndiaMART.png";
@@ -23,13 +24,17 @@ const toolData = {
     { img: wechat, title: "WeChat", desc: "Essential for communication in China" },
     { img: gpay, title: "Google Pay", desc: "Tool for transaction and payment" },
     { img: whatsapp, title: "WhatsApp", desc: "Enhance communication" },
+    { img: VPN, title: "VPN", desc: "Access global content securely" },
+
     { img: translator, title: "Google Translator", desc: "Worldwide used translation tool" },
   ],
   "China Visa & Travel": [
+    { img: eSIM, title: "E-SIM", desc: "Stay connected with China-compatible digital SIM cards" },
     { img: visa, title: "Visa Services", desc: "Assistance for visa processing" },
     { img: flight, title: "Flight Booking", desc: "Book affordable flights to China" },
     { img: passport, title: "Passport Help", desc: "Renewal & documentation services" },
     { img: hotel, title: "Hotel Booking", desc: "Accommodation across major cities" },
+   
   ],
   "B2B Marketplaces": [
     { img: alibaba, title: "Alibaba", desc: "Largest B2B wholesale platform" },
@@ -44,8 +49,10 @@ export default function ToolsSoftwareSection() {
   const [activeTab, setActiveTab] = useState("Mobile Apps");
 
   return (
-    <div className="py-10 px-4 text-center">
+      <div className="bg-gray-100 py-10 px-4 text-center">
       {/* Heading */}
+     
+
       <div className="inline-block border-2 border-red-400 px-6 py-2 rounded-full mb-4">
         <h2 className="text-2xl md:text-3xl font-semibold">Tools & Software</h2>
       </div>
@@ -75,7 +82,8 @@ export default function ToolsSoftwareSection() {
         {toolData[activeTab].map((tool, index) => (
           <div
             key={index}
-            className="border-2 border-red-300 rounded-lg p-4 text-center shadow-sm hover:shadow-md transition"
+            className="border-2 border-red-300 rounded-lg p-4 text-center shadow-sm 
+           transition-transform duration-300 hover:shadow-lg hover:-translate-y-2"
           >
             <img src={tool.img} alt={tool.title} className="h-12 mx-auto mb-3" />
             <h3 className="font-semibold">{tool.title}</h3>
